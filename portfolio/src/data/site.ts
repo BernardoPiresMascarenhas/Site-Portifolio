@@ -170,6 +170,42 @@ export const projects: Project[] = [
 
   /* Conceituais: projetos autorais de portfólio, nunca apresentados como trabalho contratado */
   {
+    slug: 'velia',
+    title: 'VÉLIA — Estética & Bem-Estar',
+    segment: 'Clínica de estética',
+    status: 'concept',
+    // TODO: adicionar a URL pública do protótipo. Sem ela, o card não exibe o botão "Visitar site".
+    image: 'velia',
+    accent: '#6f8572',
+    summary:
+      'Uma experiência digital sofisticada para uma clínica de estética contemporânea, com design editorial, formas orgânicas e animações fluidas que unem beleza, tecnologia e bem-estar.',
+    highlights: [
+      'Explorador interativo de tratamentos',
+      'Galeria editorial e simulação de agendamento',
+      'Animações suaves, pensadas também para o celular',
+    ],
+    techs: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
+    featured: true,
+  },
+  {
+    slug: 'aure-studio',
+    title: 'AURÉ STUDIO — Hair & Beauty Atelier',
+    segment: 'Salão de beleza',
+    status: 'concept',
+    url: 'https://site-salao-fawn.vercel.app/',
+    image: 'aure-studio',
+    accent: '#c4a28a',
+    summary:
+      'Um conceito digital para um salão de beleza premium, combinando fotografia editorial, tipografia elegante e animações cinematográficas em uma experiência visual marcante.',
+    highlights: [
+      'Animações vinculadas à rolagem e expansão cinematográfica de imagem',
+      'Galeria fotográfica e serviços interativos',
+      'Agendamento demonstrativo',
+    ],
+    techs: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
+    featured: true,
+  },
+  {
     slug: 'isadora-vale',
     title: 'Isadora Vale | Nutrição',
     segment: 'Nutrição & saúde',
