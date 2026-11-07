@@ -174,7 +174,7 @@ export const projects: Project[] = [
     title: 'VÉLIA — Estética & Bem-Estar',
     segment: 'Clínica de estética',
     status: 'concept',
-    // TODO: adicionar a URL pública do protótipo. Sem ela, o card não exibe o botão "Visitar site".
+    url: 'https://site-clinia-estetica.vercel.app/',
     image: 'velia',
     accent: '#6f8572',
     summary:
