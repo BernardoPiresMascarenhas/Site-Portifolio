@@ -285,15 +285,19 @@ export const projects: Project[] = [
     slug: 'jat-veiculos',
     title: 'JAT Veículos',
     segment: 'Revenda de veículos · redesign',
-    status: 'in-progress',
+    status: 'concept',
     url: 'https://site-jat-veiculos.vercel.app/',
     image: 'jat-veiculos',
     accent: '#d4a017',
     summary:
       'Conceito de redesign, não oficial, para uma revenda de novos e seminovos em Belo Horizonte, com showroom digital e estoque com busca e filtros.',
-    highlights: [],
+    highlights: [
+      'Showroom digital com destaque para os veículos',
+      'Estoque com busca e filtros',
+      'Layout responsivo, pensado também para o celular',
+    ],
     techs: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Motion'],
-    featured: false,
+    featured: true,
   },
 ];
 
