@@ -223,6 +223,24 @@ export const projects: Project[] = [
     techs: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Motion'],
     featured: true,
   },
+  {
+    slug: 'vertice',
+    title: 'VÉRTICE — Performance Training',
+    segment: 'Personal trainer',
+    status: 'concept',
+    url: 'https://site-personal-iota.vercel.app/',
+    image: 'vertice',
+    accent: '#c6f432',
+    summary:
+      'Site demonstrativo de personal trainer, com tipografia esportiva de alto impacto, visual escuro e animações marcantes. Marca e profissional fictícios, criados para mostrar uma presença digital moderna para o mercado fitness.',
+    highlights: [
+      'Hero com tipografia expressiva e fotografia em destaque',
+      'Método, modalidades e formatos de treino apresentados de forma clara',
+      'Chamada direta para agendar avaliação',
+    ],
+    techs: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Motion'],
+    featured: true,
+  },
 
   /* Em desenvolvimento */
   {
